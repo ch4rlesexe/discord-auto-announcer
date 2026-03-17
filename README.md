@@ -1,4 +1,4 @@
-## Discord Reminder Bot
+## Discord Auto Announcer
 
 This bot sends reminder messages for events in a Discord channel.
 
