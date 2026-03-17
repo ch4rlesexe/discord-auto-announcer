@@ -1,0 +1,19 @@
+{
+  "token": "YOUR_BOT_TOKEN_HERE",
+  "channel_id": "YOUR_CHANNEL_ID_HERE",
+  "role_id": [
+    "YOUR_ROLE_ID_HERE",
+    "everyone"
+  ],
+  "timezone": "America/New_York",
+  "announce_minutes_before": 15,
+  "events": [
+    {
+      "title": "Example Event",
+      "type": "Event",
+      "date": "2026-03-14",
+      "time": "08:30",
+      "location": "Example Location"
+    }
+  ]
+}
